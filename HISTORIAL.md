@@ -80,6 +80,7 @@
 - **06/12/2026**: En `index.html` se puso el subtítulo "Máximo nivel alcanzado" en mayúsculas, negrita y subrayado, y su texto "Completo / incompleto por nivel" en cursiva.
 - **06/12/2026**: En `index.html` se pusieron en mayúsculas, negrita y subrayado los subtítulos "Pirámide etaria", "Población 2022 por departamento" y "Variación 2010-2022 (%)", y sus textos de ayuda en cursiva.
 - **06/12/2026**: Se creó el repositorio público de GitHub `ANALISISCENSO` (https://github.com/gretelmichalczuk-ops/ANALISISCENSO), se agregó un `README.md` y se subió el proyecto (`index.html`, `datos_censo_2022.xlsx`, `HISTORIAL.md`, `README.md`).
+- **06/12/2026**: Se activó GitHub Pages sobre la rama `main` (carpeta raíz). El tablero quedó publicado en https://gretelmichalczuk-ops.github.io/ANALISISCENSO/ (verificado con HTTP 200).
 
 ## Temas pendientes a resolver
 

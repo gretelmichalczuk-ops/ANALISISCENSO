@@ -2,6 +2,8 @@
 
 Tablero interactivo del **Censo Nacional de Población, Hogares y Viviendas 2022** (INDEC), con foco en **Argentina y Catamarca**.
 
+🌐 **Sitio publicado:** https://gretelmichalczuk-ops.github.io/ANALISISCENSO/
+
 ## Contenido
 
 - Indicadores clave del país.
