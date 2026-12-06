@@ -85,3 +85,4 @@
 ## Temas pendientes a resolver
 
 - Definir consigna y entregables del TP2.
+- Publicar el tablero en Vercel: el proyecto `analisiscenso` quedó importado desde GitHub y a la espera de la verificación de identidad (código de 6 dígitos enviado a gretelmichalczuk@gmail.com).
