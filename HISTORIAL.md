@@ -8,6 +8,7 @@
 
 - [x] Crear la carpeta `TP2 IA`.
 - [x] Incorporar el archivo `datos_censo_2022.xlsx` (descarga reciente) a la carpeta.
+- [x] Publicar el tablero en Vercel (verificado el 14/12/2026).
 
 ## Trabajos realizados
 
@@ -81,8 +82,8 @@
 - **06/12/2026**: En `index.html` se pusieron en mayúsculas, negrita y subrayado los subtítulos "Pirámide etaria", "Población 2022 por departamento" y "Variación 2010-2022 (%)", y sus textos de ayuda en cursiva.
 - **06/12/2026**: Se creó el repositorio público de GitHub `ANALISISCENSO` (https://github.com/gretelmichalczuk-ops/ANALISISCENSO), se agregó un `README.md` y se subió el proyecto (`index.html`, `datos_censo_2022.xlsx`, `HISTORIAL.md`, `README.md`).
 - **06/12/2026**: Se activó GitHub Pages sobre la rama `main` (carpeta raíz). El tablero quedó publicado en https://gretelmichalczuk-ops.github.io/ANALISISCENSO/ (verificado con HTTP 200).
+- **14/12/2026**: Se verificó la publicación del tablero en Vercel. El proyecto `analisiscenso` (ámbito `gretelmichalczuk-9020`, importado desde `gretelmichalczuk-ops/ANALISISCENSO`) tiene un despliegue de producción **listo** sobre la rama `main` (commit `3711f9d`) y ya no muestra verificación de identidad pendiente. Los códigos de 6 dígitos disponibles en el correo (01/12 y 04/12, `gretelmichalczuk@gmail.com`) tenían validez de 5 minutos y estaban vencidos, pero no hicieron falta: el despliegue se había completado. Sitio público en https://analisiscenso-psi.vercel.app (HTTP 200, sin iniciar sesión; la URL anterior `...kjt6iom68...` sí pedía login). Verificación en navegador: título «Censo 2022 Argentina - Tablero», 11 secciones y 19 gráficos renderizados; el único error de consola es un 404 de `favicon.ico`, sin impacto en el tablero. Se actualizó el `README.md` del repositorio con ambas URLs públicas.
 
 ## Temas pendientes a resolver
 
 - Definir consigna y entregables del TP2.
-- Publicar el tablero en Vercel: el proyecto `analisiscenso` quedó importado desde GitHub y a la espera de la verificación de identidad (código de 6 dígitos enviado a gretelmichalczuk@gmail.com).

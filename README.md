@@ -2,7 +2,9 @@
 
 Tablero interactivo del **Censo Nacional de Población, Hogares y Viviendas 2022** (INDEC), con foco en **Argentina y Catamarca**.
 
-🌐 **Sitio publicado:** https://gretelmichalczuk-ops.github.io/ANALISISCENSO/
+🌐 **Sitio publicado (Vercel):** https://analisiscenso-psi.vercel.app
+
+🌐 **Copia en GitHub Pages:** https://gretelmichalczuk-ops.github.io/ANALISISCENSO/
 
 ## Contenido
 
